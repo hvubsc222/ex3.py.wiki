@@ -1,7 +1,14 @@
 #                                                     Welcome to the Ex2---OOP wiki!
 
-This assignment uses directed and weighted graph in a creative way - building a graph and making a pokemon game out of it.  
-The game contains 23 levels, which every level differs in the shape, number of pokemon and agents.  
-The porpoise of the game is for the agents to catch as many pokemon as they can in given time, with
-the lowest steps (Moves).  
-Look in the wiki for farther explanation about the way the game works and the logic behind it.
+This assignment is builed upon the previous assignment(Ex2 - https://github.com/rafasu4/Ex2---OOP ).  
+The difference is that here we're building a directed and weighted graph in python.  
+In this wiki you can find the difference in the running time of the three following methods:  
+   * shortest path
+   * connected component  
+   * connected component  
+The comparing is between three sources:  
+   * this assignment (Ex3), written in python.  
+   * the previous assignment (Ex2), written in java.  
+   * external source, library called NetworkX.
+
+
