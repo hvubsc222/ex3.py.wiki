@@ -5,7 +5,8 @@ The difference is that here we're building a directed and weighted graph in pyth
 In this wiki you can find the difference in the running time of the three following methods:  
    * shortest path
    * connected component  
-   * connected component
+   * connected component  
+  
 The comparing is between three sources:  
    * this assignment (Ex3), written in python.  
    * the previous assignment (Ex2), written in java.  
