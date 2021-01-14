@@ -1,5 +1,3 @@
-Here you will find a deeper explanation about the three algorithms, which the charts are comparing.
-
 **Shortest path:**  
 The idea – finding the shortest path between two given nodes in a graph. The algorithm is based on Dijkstra's Shortest Path Algorithm (for more explanation - https://www.youtube.com/watch?v=pSqmAO-m7Lk&t=797s)
 
