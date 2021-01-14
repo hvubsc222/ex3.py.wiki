@@ -1,5 +1,5 @@
 # G_10_80_1(with 10 vertexes and 80 edges):
-![](https://github.com/hvubsc222/ex3.py/blob/master/wiki_images/output-onlinepngtools(1).png)  
+![](https://github.com/hvubsc222/ex3.py/blob/master/wiki_images/G_10_80.png)
 # G_100_800_1(with 100 vertexes and 800 edges):  
 ![](https://github.com/hvubsc222/ex3.py/blob/master/wiki_images/G_100_800.png)
 # G_1000_8000_1(with 1,000 vertexes and 8,000 edges):  
