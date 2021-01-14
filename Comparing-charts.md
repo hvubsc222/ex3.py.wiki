@@ -1,3 +1,8 @@
+These graphs were tested on:  
+* Processor Intel(R) i5-9300H  
+* RAM 8 GB  
+* Operating system 64-bit
+
 # G_10_80_1(with 10 vertexes and 80 edges):
 ![](https://github.com/hvubsc222/ex3.py/blob/master/wiki_images/G_10_80.png)
 # G_100_800_1(with 100 vertexes and 800 edges):  
