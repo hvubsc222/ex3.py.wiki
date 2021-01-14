@@ -1,4 +1,4 @@
-#                                                     Welcome to the Ex2---OOP wiki!
+#                                                     Welcome to the Ex3---OOP wiki!
 
 This assignment is builed upon the previous assignment(Ex2 - https://github.com/rafasu4/Ex2---OOP ).  
 The difference is that here we're building a directed and weighted graph in python.  
