@@ -13,3 +13,4 @@ The comparing is between three sources:
    * external source, library called NetworkX.
 
 
+Under the section of "The Algorithms", you will find a deeper explanation about the three algorithms, which the charts are comparing.
